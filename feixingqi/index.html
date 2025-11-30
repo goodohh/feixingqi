@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情侣360格飞行棋</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-layout">
+        
+        <div id="board-left" class="board-column">
+            <div id="grid-left" class="board-grid">
+                </div>
+        </div>
+
+        <div class="center-panel">
+            <div class="game-container">
+                <h1>💖 浪漫360情侣飞行棋 💖</h1>
+                
+                <div id="player-turn-display">
+                    当前轮到：<span id="current-player" class="player-male">♂ 玩家一 (男方)</span>
+                </div>
+                
+                <div class="control-panel">
+                    <div id="dice-container" class="dice-box">
+                        <i id="dice-face" class="fas fa-dice-one"></i>
+                    </div>
+
+                    <button id="roll-dice-btn">掷骰子</button>
+                    <p id="current-position">总位置: 第 1 格 / 总 360 格</p>
+                </div>
+
+                <div class="task-display">
+                    <h2>当前任务</h2>
+                    <p id="task-content">点击 "掷骰子" 开始游戏！</p>
+                    <p id="repeat-info" class="hidden">🚨 任务已做过，请执行替代动作！</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="board-right" class="board-column">
+            <div id="grid-right" class="board-grid">
+                </div>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
